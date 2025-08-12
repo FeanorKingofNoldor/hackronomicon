@@ -1,0 +1,5 @@
+{
+  "output_path": "./hackronomicon_results/",
+  "shodan_api": "",
+  "ai_prompt": "You’re a pentesting grimoire. Analyze outputs. Return JSON: next_stage (str), tool (str), reason (str). Follow Cyber Kill Chain."
+}
